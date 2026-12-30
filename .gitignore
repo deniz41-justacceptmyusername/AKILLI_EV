@@ -1,0 +1,10 @@
+# Proteus local workspace and recovery files
+*.workspace
+*.pdsbak
+*.pdsprj.*
+Project Backups/
+Last Loaded*
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store
